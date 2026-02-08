@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Playwright Self-Study Practice Project
 
 This repository contains Playwright tests created as part of my self-study practice.
@@ -51,3 +52,4 @@ tests/
   due to lack of UI feedback.
 - The project emphasizes clarity, correctness, and understanding
   of testing principles rather than quantity of tests.
+=======
